@@ -16,6 +16,5 @@
 ---
 
 <div align="center">
-  <img height="170px" src="https://github-readme-stats-roan-beta-68.vercel.app/api?username=cv-cat&show_icons=true&count_private=true&include_all_commits=true&include_org_commits=true&theme=tokyonight&hide_border=true&custom_title=Cato%27s%20GitHub%20Stats&cache_seconds=600" />
-  <img height="170px" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=cv-cat&theme=tokyonight&utcOffset=8" />
+  <img width="100%" src="assets/stats-row.svg" alt="Cato's GitHub Stats and Commit Hours" />
 </div>
